@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+.env
+.env.*
+npm-debug.log*
+yarn.lock
+package-lock.json
+.DS_Store
+Thumbs.db
+*.log
+

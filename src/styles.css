@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .card { @apply bg-white rounded-xl shadow-sm border border-gray-200 hover:shadow-md transition; }
+  .btn { @apply inline-flex items-center justify-center px-3 py-2 rounded-lg font-medium transition focus:outline-none focus:ring-2 focus:ring-offset-2; }
+  .btn-primary { @apply bg-indigo-600 text-white hover:bg-indigo-700 focus:ring-indigo-500; }
+  .btn-secondary { @apply bg-gray-100 text-gray-800 hover:bg-gray-200 focus:ring-gray-400; }
+  .btn-success { @apply bg-emerald-600 text-white hover:bg-emerald-700 focus:ring-emerald-500; }
+  .btn-warning { @apply bg-amber-500 text-white hover:bg-amber-600 focus:ring-amber-500; }
+  .btn-outline { @apply border border-gray-300 text-gray-800 hover:bg-gray-50; }
+  .input { @apply w-full border border-gray-300 rounded-lg p-2 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500; }
+  .badge { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold; }
+  .badge-green { @apply bg-emerald-100 text-emerald-700; }
+  .badge-yellow { @apply bg-amber-100 text-amber-700; }
+  .badge-blue { @apply bg-sky-100 text-sky-700; }
+  .badge-gray { @apply bg-gray-100 text-gray-700; }
+  .table { @apply w-full text-left; }
+  .table th { @apply p-2 text-xs uppercase tracking-wide text-gray-500; }
+  .table td { @apply p-2; }
+}
+
+@layer utilities {
+  .gradient-header { @apply bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600; }
+}

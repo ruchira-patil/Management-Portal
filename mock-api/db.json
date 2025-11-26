@@ -1,0 +1,237 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "agent",
+      "password": "agent123",
+      "name": "Operations Agent",
+      "role": "Agent"
+    },
+    {
+      "id": 2,
+      "username": "manager",
+      "password": "manager123",
+      "name": "Manager",
+      "role": "Manager"
+    },
+    {
+      "id": 3,
+      "username": "admin",
+      "password": "admin123",
+      "name": "Admin",
+      "role": "Admin"
+    }
+  ],
+  "merchants": [
+    {
+      "id": 1,
+      "name": "Acme Co",
+      "email": "ops@acme.com",
+      "status": "onboarded"
+    },
+    {
+      "id": 2,
+      "name": "Beta LLC",
+      "email": "beta@biz.com",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "name": "Gamma Traders",
+      "email": "gamma@trade.com",
+      "status": "onboarded"
+    },
+    {
+      "id": 4,
+      "name": "Delta Retail",
+      "email": "support@delta.com",
+      "status": "suspended"
+    },
+    {
+      "id": 5,
+      "name": "Orion Pvt Ltd",
+      "email": "info@orion.com",
+      "status": "onboarded"
+    },
+    {
+      "id": 6,
+      "name": "Nimbus Corp",
+      "email": "contact@nimbus.com",
+      "status": "pending"
+    },
+    {
+      "id": 7,
+      "name": "Skyline Imports",
+      "email": "sales@skyline.com",
+      "status": "onboarded"
+    },
+    {
+      "id": 8,
+      "name": "Vertex Global",
+      "email": "support@vertex.com",
+      "status": "blacklisted"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "merchant": "Acme Co",
+      "amount": 2500,
+      "status": "processing"
+    },
+    {
+      "id": 1002,
+      "merchant": "Beta LLC",
+      "amount": 1200,
+      "status": "processing"
+    },
+    {
+      "id": 1003,
+      "merchant": "Gamma Traders",
+      "amount": 1800,
+      "status": "delivered"
+    },
+    {
+      "id": 1004,
+      "merchant": "Delta Retail",
+      "amount": 900,
+      "status": "cancelled"
+    },
+    {
+      "id": 1005,
+      "merchant": "Orion Pvt Ltd",
+      "amount": 3200,
+      "status": "processing"
+    },
+    {
+      "id": 1006,
+      "merchant": "Nimbus Corp",
+      "amount": 1450,
+      "status": "shipped"
+    },
+    {
+      "id": 1007,
+      "merchant": "Skyline Imports",
+      "amount": 2100,
+      "status": "processing"
+    },
+    {
+      "id": 1008,
+      "merchant": "Vertex Global",
+      "amount": 4000,
+      "status": "on-hold"
+    },
+    {
+      "id": 1009,
+      "merchant": "Acme Co",
+      "amount": 1800,
+      "status": "delivered"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "orderId": 1001,
+      "amount": 2500,
+      "status": "reconciled"
+    },
+    {
+      "id": 2,
+      "orderId": 1002,
+      "amount": 1200,
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "orderId": 1003,
+      "amount": 1800,
+      "status": "failed"
+    },
+    {
+      "id": 4,
+      "orderId": 1004,
+      "amount": 900,
+      "status": "refunded"
+    },
+    {
+      "id": 5,
+      "orderId": 1005,
+      "amount": 3200,
+      "status": "pending"
+    },
+    {
+      "id": 6,
+      "orderId": 1006,
+      "amount": 1450,
+      "status": "reconciled"
+    },
+    {
+      "id": 7,
+      "orderId": 1007,
+      "amount": 2100,
+      "status": "pending"
+    },
+    {
+      "id": 8,
+      "orderId": 1008,
+      "amount": 4000,
+      "status": "failed"
+    },
+    {
+      "id": 9,
+      "orderId": 1009,
+      "amount": 1800,
+      "status": "reconciled"
+    }
+  ],
+  "tickets": [
+    {
+      "id": 1,
+      "subject": "Missing invoice",
+      "description": "Invoice for order 1001 missing",
+      "status": "closed"
+    },
+    {
+      "id": 2,
+      "subject": "Payment delay",
+      "description": "Payment for order 1003 still pending",
+      "status": "open"
+    },
+    {
+      "id": 3,
+      "subject": "Wrong shipment",
+      "description": "Order 1004 shipped to wrong address",
+      "status": "in-progress"
+    },
+    {
+      "id": 4,
+      "subject": "Merchant suspended",
+      "description": "Delta Retail asking reason for suspension",
+      "status": "resolved"
+    },
+    {
+      "id": 5,
+      "subject": "Order stuck",
+      "description": "Order 1007 not moving for 2 days",
+      "status": "open"
+    },
+    {
+      "id": 6,
+      "subject": "Refund request",
+      "description": "Need refund status for order 1004",
+      "status": "closed"
+    },
+    {
+      "id": 7,
+      "subject": "Email update issue",
+      "description": "Orion's email not receiving notifications",
+      "status": "open"
+    },
+    {
+      "id": 8,
+      "subject": "Technical glitch",
+      "description": "Merchant dashboard not loading",
+      "status": "in-progress"
+    }
+  ]
+}
